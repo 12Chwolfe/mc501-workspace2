@@ -1,0 +1,240 @@
+---
+title: "White Paper"
+format: html
+title: "A Nicer Era of Politics: An Analysis of Issue-Focused Social Media Campaigning Tactics Used by Progressive Candidates"
+author: "Chloe M. Wolfe"
+---
+
+# ABSTRACT
+
+In recent elections, social media campaigns have become increasingly important in reaching potential voters, particularly younger generations. Along with the increase in social media-focused campaigns, negative campaigns have gained popularity because the negativity increases media coverage. However, as New York City Mayor Zohran Mamandi and Michigan Senator-elect Abdul El-Sayed have found success through their viral social media campaigns mainly focused on their campaign issues and less on attacking their opponents, questions arise about which tactics actually increase candidate knowledge and eventual action among voters. This study asks questions about their campaign tactics on Instagram, the role of conflict in the campaigns, and the role of young voters in their campaigns. I argue that despite the negative campaigns run against them — mostly focused on their identities — these candidates created viral content focused on their issues that young voters identified with, increasing their voter turnout. A content analysis of 50 videos posted by both Mamdani and El-Sayed’s campaigns found that the few videos containing conflict content were still focused on their campaign promises.
+
+# INTRODUCTION
+
+
+## The Question and the Gap
+
+In recent years, politics has seemingly become more polarized, and according to Gallup polls from 1992 to 2024, this is true. Fewer Americans identify as moderate, and more are identifying as conservative or liberal (Brenan, 2025). This rise in polarization coincides with the nationalization of elections — wherein more Americans base their vote on their feelings about national party leaders and, most importantly, the president (Abramowitz, 2022). After the election of Donald Trump in 2016, polarization took a drastic turn. Instead of seeing politics as a game of polite disagreement and compromise, Americans have begun to believe that politics is a battle between their perceived “good" and "evil” (Abramowitz, 2022). As polarization rises, our media system is capitalizing on the phenomenon by increasing its coverage of political topics and focusing on “negative” or “conflict-driven” news (Maier & Nai, 2022). This then drives political candidates looking for electoral wins to increase negativity and conflict within their campaigns in order to garner more traditional media coverage (Haselmayer & Jenny, 2026). While traditional media coverage remains a large aspect of a political campaign, social media has played an increasingly important role in successful campaigns in recent election cycles — especially among younger demographics (McClain, 2024; Santi et. al., 2025). As more Americans turn to social media for their political news, knowing what social media campaign strategies work amongst this voter coalition is integral to running successful modern political campaigns (St. Aubin & Liedke, 2025; McClain, 2024).
+
+Although there are several explanations for both Zohran Mamdani and Abdul El-Sayed’s electoral success, this paper takes the perspective that their issue-focused social media campaigns played a large role in their victories over opponents. Prior to the general election, El-Sayed was looked at as a test of the winning ability of democratic socialists among the general population (Cappelletti, 2026). After his success in the general midterm election — which was glaring, with a 7-point difference between him and his opponent Mike Rogers — understanding the mechanisms behind his win will be imperative to understanding successful social media campaigns in a changing political communication environment (NBC, 2026).
+
+## The Theoretical Lens
+
+Despite the trend of negative messaging in political campaigning, Mayoral Candidate Zohran Mamdani positioned his social media campaign for the 2025 New York City Mayoral primary and general election as an issue- and campaign-promises-forward campaign. While there was still some conflict-focused content in his social media campaign, a vast majority of it was focused on the issues he was running to address (Stavropoulos, 2026). In the 2026 Midterm primary and general elections, Michigan senatorial candidate Abdul El-Sayed was labeled by traditional media as a “mini-Mamdani” because of their mostly shared ideological positioning, identification with progressive policies, age, religion, and — for the purposes of this analysis — their use of social media as a campaigning tool (Mays, 2026). Both campaigns heavily focused on the issues they wanted to tackle if elected — with Mamdani’s focus being on affordability and El-Sayed’s being universal healthcare. Through a quantitative and qualitative approach, I will analyze and compare their social media campaigns to evaluate the effectiveness of campaign techniques used by these elected Democratic Socialist candidates.
+
+## A Rival Lens
+
+An argument made for campaigning in recent election cycles is that campaigns must be negative in nature to garner more attention. While conflict is not new to the world of politics, it has changed drastically since the election of Donald Trump in 2016 (Abramowitz, 2022; Heseltine, 2025). A rise in polarization among voters has led to changes in not only the campaign tactics employed by politicians but also how the media covers these campaigns. One change is the tone of campaigns. Competitiveness and ideological diversity have led to more negative campaigning (Maier & Nai, 2022). This negative campaigning strategy also leads to sensationalism in the news media surrounding the election. With the increase of “infotainment” — a mix of entertainment and information where political information is shared through “entertainment frames and perspectives” — and the move to a “softer-news” style, the news Americans are consuming about the election focuses on more trivial and conflict-heavy topics (Marinov, 2020; Maier & Nai, 2022; Haselmayer & Jenny, 2026). Therefore, to increase their name recognition and news coverage, candidates often increase their negative campaigning approach.
+
+The campaigns are not the only “negative” aspect of the election process. Research has found that in recent elections, one-third of Americans vote based on their dislike of the other candidate rather than liking the candidate they vote for (Garzia & Silva, 2022). Using a rational choice voting heuristic, voters considered “both retrospective performance evaluations and strength of partisanship” when casting their votes (Garzia & Silva, 2022 pg 303). The likelihood of voters using the “negative voting” model increases when they lack partisanship and hold a negative view of the economy (Garzia & Silva, 2022). While the understanding of the negative associations with both voting and campaigns helps explain the state of politics, this research does not explain the success that both Mamdani and El-Sayed had with the electorate despite their issue-focused campaign techniques.
+
+## Research Questions and Hypotheses
+
+RQ1: What campaign techniques did Mamdani and El-Sayed utilize in their Instagram social media campaigns?
+RQ2: What role did conflict play in Mamdani and El-Sayed’s campaigns?
+RQ3: What role did young voters play in Mamdani and El-Sayed’s election?
+
+H1: Progressive candidates focusing their social media content on campaign promises related to issues most Americans care about (e.g., the economy and healthcare) leads to a higher voter turnout among younger voters for the candidates despite their controversial identification with progressive policies.
+
+RQ1 and RQ2 will be answered through a qualitative content analysis of both Mamdani and El-Sayed's Instagram social media campaigns also using news coverage of their opponents' campaigns and actions. RQ3 will be answered through an analysis of exit-poll data and election results/demographic data. H1 will be tested through a quantitative analysis of the candidates' social media campaigns and their correlation with voter turnout among younger voters. A multi-variate regression will be used on the data collected from the candidates' social media campaigns to determine if there is a correlation between the variables identified and increased viewership.
+
+# METHODS
+
+## Unit of Analysis
+
+1 Instagram Reel posted during the Primary or Midterm election seasons
+
+This study will also include the following fields: the date of the post, the number of likes on the post, and the number of views on the post.
+
+## Population, Frame, and Sample
+
+```{=html}
+1 video chosen from @zohrankmamdani or @abdulelsayed's Instagram reel posts during the Primary or Midterm election seasons (For Mamdani, January 1st, 2025 - November 2nd, 2025; for El-Sayed, January 1st, 2026- November 3rd, 2026).
+
+The study draws on a self-created dataset, Mamdani_ElSayed_data.csv which contains a total of 100 videos. All videos were posted in the time period stated above and were chosen by the number of views they had. Data collected along with the videos included the date of publication, the number of views, and the accounts who published the videos.
+
+For my sample reliability test, I coded 20 videos, 10 from @zorhankmamdani and 10 from @abdulelsayed, with the codebook frozen on November 8, 2026. MC 501 Pilot Codes has one row per reel: Video creator(s), video description, link, date posted, view count, draw order, and my five coded variables from each pass. From the overall sample of 100 videos, 10 were randomly chosen from each candidate amounting in 20 total sample videos. Due to the small sample of videos, these videos remained in the sample size for the final coding.
+```
+
+## Data Provenance
+
+```{=html}
+Due to the vast number of videos and a limit on time as the only coder for this project, data was also reduced based on the view count. For El-Sayed, videos with more than two million views were added to the data set, amounting to a total of 38 videos. For Mamdani, videos with more than four million views were added to the data set, amounting to a total of 62 videos.
+
+At the time that the data was first collected, El-Sayed had not yet won the 2026 general midterm election. Following his electoral win, views and likes increased drastically. The data from both politicians was analyzed and recorded after their electoral wins, which affected the viewership of both data sets. While the original content from El-Sayed was collected based on the 2-million-view margin after his electoral win, viewership increased after his electoral win, so, when recording the view counts of the videos, the numbers had increased from collection to analysis. A higher threshold for data collection was chosen for Mamdani because of the popularity his social media page already had at the time this data was initially collected. Setting the threshold at the same number of views for Mamdani as for El-Sayed would have added several more videos to the full data set that was uncompletable due to my time constraints.
+```
+
+## The Codebook
+
+```{=html}
+The codebook was developed prior to coding the first 20 videos and edited for clarity afterwards. It codes for five variables based on the content of the video and caption.
+
+— 'view_count' (1, 0)  Is the main discussion of these posts centered around the economy, healthcare, foreign policy, crime, immigration, gun policy, or abortion? The videos may look different in terms of actual content or storyline, but they must be primarily about one of the above topics. If the video contains discussion of the above topics, it was coded as 1. If there was no discussion of the above topics, it was coded as 0. Topics from each were recorded.
+
+— 'confrontation_establishment' (3, 2, 1, 0) Does the video contain content that is confrontational to an opponent or their political beliefs? Does the video challenge the establishment or the political system? Mark as 1 if the video mentions opponents and how either Mamdani or El-Sayed is a better candidate. Mark as 2 if the video challenges the status quo of the American political system. For both of these categories, list what the confrontation is. Mark as 3 if the video is both confrontational to the establishment and opponents. Mark as 0 if none of the above are present.
+
+— 'Personality' (6, 5, 4, 3, 2, 1, 0) As social media becomes a way to circumvent traditional media sources during a campaign, potential voters are relying on character testaments for voting heuristics (McGregor, 2018). In other words, voters are taking the characteristics, presentation, and personality of the politicians as presented on social media into account when casting their ballot.Mark as 1 if the video “revealed the aspect of a candidate’s personal life” (McGregor, 2018). Mark as 2 if the video “presented family or personal preferences” (McGregor, 2018). Mark as 3 if the video “contained some form of self-disclosure” (McGregor, 2018). Mark as 4 if the video contains discussion of the candidate’s tie to the constituency they are running for. Mark as 5 if the politician is charismatic — which I define as a politician acting in a way that one would not particularly believe a politician would act. Mark as 6 if the video has more than one of the above values and take note of which values are present. Mark as 0 if the video does not discuss any of the above.
+
+— 'religion' (2, 1, 0)  Religious identification was a point of contention for both candidates — who both identify as Muslim — with both opposing candidates and the public condemning their religious beliefs (Offenhartz, 2025; Gibbons, 2026). Mark as 1 if the video content discusses religion and label which religion is mentioned. Mark as 2 if the candidate defends or discusses their religion (Islam) in the video. Mark as 0 if the video does not discuss religion.
+
+— 'virality' (3, 2, 1, 0) A unique aspect of social media is its ability to produce “trends” and “viral” moments that can be recreated. I define virality as something that recreates a trend as seen elsewhere on the platform. The trend could be a song, a dance, a meme, or a sound many people have been using across various video-based platforms. This section also includes moments that became viral moments as a result of the candidate’s media presence. Celebrities also play an increasingly large role in the political realm (both political celebrities such as podcasters or streamers and traditional celebrities). Mark as 3 if the video contains a celebrity of any niche and uses a viral sound, song, dance, meme, or sound. Mark as 2 if the video contains a celebrity from any niche. Mark as 1 if the video content uses a viral sound, song, dance, meme, or sound. Mark as 0 if the video does not use any viral content.
+
+The codebook changed minimally after the sample code. 'establishment' was initially defined as a discussion of other candidates who are currently in charge of government in the United States, it was then changed to include discussion of other candidates and deep democratic issues in America (i.e. capitalism, patriarchy, distribution of wealth). 'virality' was also redefined to include the coding of the politican's behavior. Before coding, I added another value labeled as “charisma,” which I define as the politician acting in a way that you would not particularly think a politician would act. This value also included videos where the politicians seemed to connect with others in the video. 'religion' was simplified to include discussion of multiple religions into one value. If the video mentioned multiple religions (for example, Christianity and Judiasm) it was coded as 1 and labeled. 'virality' was added just before coding the sample. 1 was initially defined to only include  “a song, a dance, a meme, or a sound many people have been using across various video-based platforms,” but was then changed to include moments that broke out of social media and became popular in traditional media and the general zeitgeist that were produced by the politicians themselves. The intial definition of 2 only included traditional celebrities and political celebrities but was redefined to "political actors such as podcasters, streamers, and online influencers." The full codebook, with its decision rules and paraphrased examples, is in Appendix A.
+
+```
+
+## Cases That Did Not Fit
+
+```{=html}
+All the videos collected fit the codebook. There was not a single video that did not at least have one of the five variables present. The codebook was designed to be broad enough to label different aspects previously identified within the videos in order to record the frequency of the variables present. The codebook succeeded in this. If a variable was difficult to define within the video, I refered to case rules previously set within the codebook.
+```
+
+## Preparing the Data
+
+```{=html}
+For the 'confrontation_establishment' variable the coding instructions defined confrontation of candidates and the establishment as seperate. If a video contained both variables it was marked as a seperate numeral. However, for the purposes of the regression analysis, any video that contained confrontation of the establishment was coded as a 1 and the confrontation of just opponents was coded as a 0. This variable was intended to see if discussing the establishment had any effect on the view count.
+```
+
+## Reliability
+
+```{=html}
+
+There is only one coder for this study, so every reliability claim here is about my own consistency over time, intracoder reliability (stability), not agreement between two coders. In order to test my reliability, a sample pilot code was conducted on 20 videos. These videos were coded twice, 48 hours apart. Both passes through the data are mine, so the following figure measures how consistently I apply the codebook over time, not agreement between coders. I will refer to this reliability as stability since I conducted both passes. I used Cohen's kappa to measure my intracoder reliability (stability) for each variable. I chose Cohen's kappa because of its ability to account for the differences in values coded by different coders. This measurement also works well with nominal data, which is the type of data I am collecting. I chose this measurement over Krippendorff's alpha because of its focus on nominal data and its ability to account for chance (Lombard et al., 2002). Cohen's kappa does have its limitations for this study. Cohen's kappa is meant to measure agreement between two coders, since I am only one coder, I will be using it to measure my own stability over time. The percent agreement alone is not enough because it doesn't account for chance agreement.
+
+The threshold for Cohen's kappa is between 0.61-.80, which is considered substantial (Landis & Koch, 1977). A stability figure is a weaker claim than agreement between two coders and will not be reported as if it were one.
+
+I coded all 20 videos on 11/8/26 and re-recorded them on 11/10/26, 48 hours later. I watched the videos in a different order than my first code run, in a different sheet, so I was unable to see the previous code. I then combined both of the codes on Mamdani_ElSayed_Pilot_Codes and computed Cohen’s kappa for each variable. Of my five variables, two did not pass the reliability test with a threshold of .61. *Voter issue: 0.694, Confrontation: 0.600, Personality: 0.608, Religion: 0.845, and Virality: 0.756.* To improve the computation of Cohen's kappa, variables were redefined and altered to improve the stability between different codes. Following the re-definition and all five variables passed the reliability test in the actual passthrough of 50 videos (25 per candidate). Again, these videos were coded twice, 48 hours apart with the first code occuring 11/25/26 and the second occuring 11/27/26. Cohen's Kappa for the five variables were as follows: *Voter issue: 0.802, Confrontation: 0.835, Personality: 0.781, Religion: 0.871, Virality: 0.885.*
+```
+
+## Pre-registration and Departures
+
+```{=html}
+The plan for this study was registered before the final code, however the course file had to be updated after this registration so I had to re-download the course file and re-upload the codebook to the repository. The codebook was frozen on 11/24/26 but only committed to the repository on 12/15/26. The codebook contains the initial reserch question, the hypothesis, the frame, the sample, the variables, the coding procedure, and the reliability threshold.
+```
+
+# RESULTS
+
+# Results
+
+```{r}
+analysis <-read_csv("Mamdani_ElSayed_data.csv") %>%
+  transmute(
+    DV_1   = log10(view_count + 1),
+    IV_1    = factor(issues),
+    IV_2    = factor(confrontation_establishment),
+    IV_3    = factor(Personality),
+    IV_4    = factor(religion),
+    IV_5    = factor(virality)
+ )
+
+glimpse(analysis)
+```
+
+## Descriptive Statistics
+
+The 50 videos were coded on five variables. Variable 1, voter issues/campaign promises, found that a vast majority of the videos discused voter issues with the combined percentage being 72%, El-Sayed 76%, and Mamdani at 68%.
+
+Variable 2, confrontation, found that a majority of the videos were not confrontational in any way (34% combined, 32% for El-Sayed, and 36% for Mamdani). Confrontation of opponents was the lowest percentage (16% combined, 8% for El-Sayed, and 24% for Mamdani). There was a variance between the two candidates in the definition that combined confrontation of the establishment and opponents with Mamdani's coded videos being 36% confrontational to both and El-Sayed's only being 16% (26% combined).
+
+Variable 3, personality, had the largest variation due to the many different definitions. However for both candidates, a majority of the videos contained multiple definitions (58% combined, 52% for El-Sayed, and 64% for Mamdani). Charisma had the highest share of the percentage outside of the multiple definitions (20% combined, 28% for El-Sayed, and 12% for Mamdani). The other definitions held very low percentages. However, these variables were necessary to be included because of the definition including multiple definitions. Personal life was 0% of the overall share. However, this variable was often found with other variables.
+
+Variable 4, religion, was not significant at all. 82% of the videos combined (80% for El-Sayed and 84% for Mamdani) did not mention religion at all. 12% of the videos combined and for El-Sayed and Mamdani separately mentioned Islam. The rest of the percentage went to other religions (6% combined, 8% for El-Sayed, and 4% for Mamdani).
+
+Variable 4, virality was more varied. The highest percentage did not contain any "viral" moments or celebrities (40% combined, 36% for El-Sayed, and 44% for Mamdani). The second highest percentage was a viral moment, song, dance, meme, or sound (30% combined, 32% for El-Sayed, and 28% for Mamdani). Celebrity had the next highest percentage with all the percentages being 16%. The lowest percentage was the definition including both celebrity and viral (14% combined, 16% for El-Sayed, and 12% for Mamdani).
+
+In order to see if any of these variables had an impact on the virality of the selected videos a linear regression was conducted. View Count served as the dependent variable with the coded variables being the independent variable. The regression, however, found that only all of the variables combined had a slightly significant result. None of the variables alone had any significant impact on the view count of the videos. Overall, the regression had a very small effect size (0.1085). The p-value is 0.3893 (not significant). The degree of freedom is 1.071 on 5 and 44.
+
+## Figures
+
+```{r}
+#| label: fig-3-1-qq
+#| fig-cap: "Q-Q plot of standardized residuals."
+#| fig-alt: "Q-Q plot of the standardized residuals. The points have a slight S curve indicating that this is a normal distribution with slight deviations."
+#| echo: false
+plot(regression1, which = 2)
+library(ggplot2)
+
+fig_3_1 <- ggplot(data = data.frame(std_resid = rstandard(regression1)), aes(sample = std_resid)) +
+  stat_qq() +
+  stat_qq_line(linetype = "dashed", color = "gray40") +
+  labs(
+    title = "Q-Q plot",
+    x = "Theoretical Quantiles",
+    y = "Standardized Residuals"
+  ) +
+  theme_minimal()
+
+ggsave("3.1.png", plot = fig_3_1, width = 6, height = 4.5, dpi = 300)
+
+fig_3_1
+```
+
+## Tests of the Research Questions
+
+My data could not directly test my research questions. However, it was able to provide information to help explain what could possibly answer my research quesitons and support my hypothesis. See discussion for more.
+
+## Robustness Check
+
+Because the view counts were heavily skewed (the highest being 54.7 million and the lowest being 2.1 million) the dependent variable was reduced using the Base-10 Logarithm. This normalized the distributions of the residuals resulting in only a slight s-curve.
+
+*Regression*
+```{r}
+regression1 <- lm(DV_1 ~ IV_1 + IV_2 + IV_3 + IV_4 + IV_5, data = analysis)
+summary(regression1)
+```
+
+
+# DISCUSSION
+
+This study found several important findings as far as the content analysis of the campaigns was concerned. As expected the regression did not yield any significant results. The quantitative aspect of this research had a power that was too low to accurately predict anything. The nature of social media is also unpredictable. It is difficult to predict which content will continuously do well with an audience. However, the content analysis aspect of this project can somewhat answer my research questions.
+
+
+Prior to the general election, El-Sayed was seen as a test of the winning ability of progressive candidates among the general population (Cappelletti, 2026). After his success, the importance of his campaigning strategy and campaign issues has become an important topic to study. Both faced campaigns focusing on their “un-Americanness” due to their religion and their ancestry (Layne, 2026; Schneid, 2025). While both candidates did address their opponent's campaigns in an aggravated way, they approached their defense with humor and, in most cases, turned it around to talk about the voter issues prevalent in their campaigns.
+
+## The Findings and the Theory
+
+While there is no definitive answer to RQ1, the percentage of issue focused content (72% overall, 76% for El-Sayed, and 68% for Mamdani) shows a clear trend in what their campaigns focused on. Another factor to RQ1 is the personality variable. Out of the 50 videos, on two were coded as a 0. One of which was Barrack Obama talking at a political rally for El-Sayed. Candidates feeling like real people seems to be incredibly important to voters and their social medias played a part in this humanization.
+
+
+RQ2 looked at the role of conflict in each candidate's campaign. As expected, most of their content either focused on the role the establishment played in producing their campaign issues or contained no conflict at all. The highest percentage over allfor the candidates was no conflict present (34%). El-Sayed focused mainly on the establishment (44%) with the next highest percentage being no conlict (34%). Mamdani's campign was slightly different with the combined code of establishment and candidate tied with no conflict (36%). This can be partly explained by the difference in the seats they were running for and their opponents. Mamdani's main opponent, Andrew Cuomo, had been the Governor of New York prior to running for the mayoral seat of New York City meaning he had direct effect on policies in the state before resigning in 2021 (Offenhartz, 2025). These candidates’ electoral wins suggest campaings might not need to be as negative as the trend has been in the past few years. Instead, a focus on issues and charisma might be a better tactic. As far as campaigning techniques go, a focus on social media was imperative in both of these elections.
+
+RQ3 can be answered through exit polls and election analysis. While younger voters were not the most important demographic in either election, they largely voted for both Mamdani and El-Sayed. In 2025, 41.9% of those aged 18-29 participated in the New York City mayoral election, of this percentage 78% voted for Mamdani (NYCCFB, 2025). In 2026, 13% of the young eligible voters in Michigan participated in the senatorial election, 69% voted for El-Sayed within this group (New York Times, 2026). These findings suggest that younger voters play an important role in the elections and they are overwhelmingly voting for progressive candidates. In the future, further studies should be conducted on the issues most salient within the younger voting demographic. Another potential study — in closer alignment with the original study developing the agenda-setting theory — should focus more on these younger voters and what they voted about. This proposed study should also focus on the content that these young voters most identified with. Social media is important for this bloc, but just how important are these platforms to individuals participating in elections?
+
+In intersting finding that did not necessarily have any impact on my research questions or hypothesis wasthe variable discussing religion. An overwhelming majority of the videos did not mention any religion at all (82% overall, 80% for El-Sayed, and 84% for Mamdani). Despite their opponent's campaigns heavily focuing on Mamdani and El-Sayed's shared religion their campaigns rarely mentioned it unless it was in defense of themselves (Layne, 2026; Schneid, 2025).
+
+## Significance and Size
+
+None of my results were significant with a p-value: 0.3893 meaning the effect size is minimal.
+
+## Limits
+
+This study is heavily limited by the lack of discussion with the demographic I am studing. Without being able to talk to young voters, we cannot accuretly decide what they connected with. While my data can show which posts were most popular, I can not show the correlation between young voters chosing to vote for these candidates and their enjoyment of these social media campaigns. However, this data — not just my coded data but election results and exit-polls — does suggest that voters as a whole identify with the campaign policies and issues the candidates focused on. Another weakness is the lack of multiple coders. As the creator and the coder, bias is prevelent in this study.
+
+
+
+# REFLECTION
+
+The hardest part of this research for me was the limits on the type of data I was allowed to collect. My chosen data can not fully answer some of my questions or my hypothesis. Without actually talking to the people I am studying I cannot answer anything definitively. My data shows that there are specific topics that these candidates focused on, but it does not tell us if these candidates won because of social media. It also shows that there can and should be further research into the impact of social media campaigns, the techniques that the candidates use, and what voters are connecting with. If I could do this again, I would definetly attempt either a survey or focus group where I could actually talk with young voters and see where their thoughts are on progressive candidates, social media campaigns, and voter issues.
+
+
+# REFRENCES
+McGregor, S. C. (2018). Personalization, social media, and voting: Effects of candidate self-personalization on vote intention. New media & society, 20(3), 1139-1160. Lombard, M., Snyder‐Duch, J., & Bracken, C. C. (2002). Content analysis in mass communication: Assessment and reporting of intercoder reliability. Human communication research, 28(4), 587-604. Landis, J. R., & Koch, G. G. (1977). The Measurement of Observer Agreement for Categorical Data. Biometrics, 33(1), 159–174. https://doi.org/10.2307/2529310
+New York City Campaign Finance Board. (2025). 2025 Voter analysis report | NYC VOTES. nycvotes.org. https://www.nycvotes.org/why-vote/reports-and-data/2025-voter-analysis-report/
+How Michigan voted in 2026. (2026, November 4). The New York Times. https://www.nytimes.com/interactive/2026/elections/voter-trends-michigan.html
+Offenhartz, J. (2025, June 26). How Zohran Mamdani’s “joyous” ground game helped him topple Cuomo. AP News. https://apnews.com/article/zohran-mamdani-volunteers-nyc-mayor-election-f693aed2a05ef98baf556e05ac4e8538
+Cappelletti, J., & Associated Press. (2026, August 6). How Abdul El-Sayed rose from political oblivion to progressive breakthrough in Michigan. PBS News. https://www.pbs.org/newshour/politics/how-abdul-el-sayed-rose-from-political-oblivion-to-progressive-breakthrough-in-michigan.
+Layne, N. (2026, November 4). Politics of fear failed to stop El-Sayed’s historic US Senate win. Reuters. https://www.reuters.com/business/media-telecom/politics-fear-failed-stop-el-sayeds-historic-us-senate-win-2026-11-04/.
+Schneid, R. (2025, November 5). The billionaires who failed to stop Zohran Mamdani, and how much they spent. Time. TIME. https://time.com/7331119/zohran-mamdani-billionaires-ackman-bloomberg/
+Abramowitz, A. I. (2022). The polarized American electorate: The rise of partisan-ideological consistency and its consequences. Political Science Quarterly, 137(4), 645-674.
+Maier, J., & Nai, A. (2022). When conflict fuels negativity. A large-scale comparative investigation of the contextual drivers of negative campaigning in elections worldwide. The Leadership Quarterly, 33(2), 101564.
+Haselmayer, M., & Jenny, M. (2026). Contesting reputational advantages: Issue ownership and negative campaigning. Party Politics, 13540688261487848.
+McClain, Colleen. “About Half of TikTok Users under 30 Say They Use It to Keep up with Politics, News.” Pew Research Center, August 20, 2024. https://www.pewresearch.org/short-reads/2024/08/20/about-half-of-tiktok-users-under-30-say-they-use-it-to-keep-up-with-politics-news/.
+Santi, Triana, Katimin Katimin, and Hasrat Efendi Samosir. “The Art of Persuasion in the Political Arena: The Vital Role of Rhetoric in Shaping Public Opinion.” Journal Analytica Islamica, 2025.
+St. Aubin, C., & Liedke, J. (2025, September 25). News platform fact sheet. Pew Research Center. https://www.pewresearch.org/journalism/fact-sheet/news-platform-fact-sheet/.
+NBC News. (2026, November 3). Michigan U.S. Senate midterm election 2026: Live results. NBC News. Nbcnews.Com. https://www.nbcnews.com/politics/2026-elections/michigan-senate-results.
+Stavropoulos, A. (2026). The Algorithm Mayor: How TikTok Reshaped Political Campaigning in the 2025 NYC Election. Available at SSRN 6055314.
+Marinov, R. (2020). Mapping the infotainment literature: current trajectories and suggestions for future research. The communication review, 23(1), 1-28.
+Mays, J. C. (2026, August 5). Mayor Says El-Sayed’s Win Shows He Is More Than a ‘Mini-Mamdani.’ The New York Times. https://www.nytimes.com/2026/08/05/us/politics/el-sayed-mamdani-michigan-election.html.
+Garzia, D., & Ferreira da Silva, F. (2022). The electoral consequences of affective polarization? Negative voting in the 2020 US presidential election. American politics research, 50(3), 303-311.
+
+:::
