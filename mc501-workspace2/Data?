@@ -1,0 +1,26 @@
+---
+title: "Data Analysis"
+format: html
+---
+
+```{r}
+codes1 <-read_csv("Mamdani_ElSayed_data") %>%
+  transmute(
+    DV_1   = log10(view_count + 1),
+    IV_1    = factor(issues),
+    IV_2    = factor(confrontation_establishment),
+    IV_3    = factor(Personality),
+    IV_4    = factor(religion),
+    IV_5    = factor(virality)
+ )
+
+glimpse(codes1)
+```
+
+```{r}
+```
+
+```{r}
+regression1 <- lm(DV_1 ~ IV_1 + IV_2 + IV_3 + IV_4 + IV_5, data = codes1)
+summary(regression1)
+```
